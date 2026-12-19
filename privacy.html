@@ -27,59 +27,94 @@
 <body>
 <div class="wrap">
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: November 19, 2026</p>
+  <p class="updated">Last updated: December 19, 2026</p>
 
-  <p>Climb is a habit-tracking and social accountability app. This page explains what information Climb collects, how it's used, and what control you have over it.</p>
+  <p>Climb is a habit-tracking and social accountability app operated by Ethan Lightfoot ("Climb," "we," "us"). This page explains what information Climb collects, how it's used, who it's shared with, and what control you have over it. By using Climb you also agree to our <a href="terms.html">Terms of Use &amp; Community Guidelines</a>.</p>
 
   <h2>Information we collect</h2>
   <p>When you use Climb, we collect:</p>
   <ul>
-    <li><strong>Account information</strong> — your name, email address, and password (handled securely by our authentication provider).</li>
-    <li><strong>Profile and goal data</strong> — the goals you set, the groups and friends you connect with, and your activity streaks.</li>
-    <li><strong>Content you create</strong> — proof photos and videos ("summits"), captions, comments, reactions, and messages you send to friends or groups.</li>
-    <li><strong>AI Coach conversations</strong> — messages you send to the in-app AI Coach, and any photos you choose to attach to those conversations, including screenshots from fitness or wearable apps (Garmin, Fitbit, Strava, sleep trackers, and similar).</li>
-    <li><strong>Device permissions</strong> — camera, microphone, and photo library access (only when you choose to take or attach a photo or video), and a notification token if you enable push notifications.</li>
+    <li><strong>Account information</strong> — your first name, username, email address, and password (the password is handled by our authentication provider and is never visible to us), plus the date you accepted our Terms.</li>
+    <li><strong>Profile information</strong> — an optional profile photo, bio, and tags.</li>
+    <li><strong>Goal and activity data</strong> — the goals you set and their privacy settings, the days you complete or miss them, your ascent (streak) count, the groups and friends you connect with, friend requests, and nudges you send or receive.</li>
+    <li><strong>Content you create</strong> — proof photos and videos ("summits"), comments, reactions, and direct and group messages.</li>
+    <li><strong>AI Coach data</strong> — messages you send to the AI Coach and its replies, any photos you attach, recipe and workout notes you save for the Coach, and health and fitness stats the Coach reads from screenshots you upload (see "Health and fitness data" below).</li>
+    <li><strong>Safety data</strong> — reports you file (including the reason, any details you add, and the content being reported) and the list of people you've blocked.</li>
+    <li><strong>Device information</strong> — a push notification token if you allow notifications, and your device platform (iOS). Camera, microphone, and photo library access is used only when you choose to take or attach a photo or video; we don't access your library in the background.</li>
   </ul>
+  <p>We don't collect your precise location, contacts, or advertising identifier, and Climb does not read data from Apple Health (HealthKit).</p>
+
+  <h2>Health and fitness data</h2>
+  <p>If you upload a screenshot from a fitness, wearable, or sleep app (for example Garmin, Fitbit, Strava, Whoop, Oura, or Apple Health), the AI Coach reads the numbers visible in it — such as recovery, strain, sleep hours or score, resting heart rate, HRV, steps, calories burned, distance, and pace — and we save those numbers to your account so the Coach and the Body Analytics card can refer back to them. This data is only visible to you. We never use health or fitness data for advertising, marketing, or data mining, and we never sell it.</p>
 
   <h2>How we use this information</h2>
-  <p>We use this information to run the core features of Climb: showing your goals and streaks, displaying posts to the friends and groups you've shared them with, sending reminders and nudges you've opted into, and powering the AI Coach.</p>
-  <p>When you send a message or photo to the AI Coach, that content is sent to Anthropic's Claude API to generate a response. If you upload a screenshot from a fitness or wearable app, the Coach reads the numbers visible in that image and we store those metrics on your account so the Coach can refer back to them in later conversations.</p>
+  <ul>
+    <li>To run Climb's features: showing your goals and ascent, displaying posts to the people you've shared them with, messaging, groups, and friend features.</li>
+    <li>To send notifications you've allowed — nudges, group completions, new messages, and goal reminders.</li>
+    <li>To power the AI Coach (only if you turn it on — see below).</li>
+    <li>To keep Climb safe: filtering banned language, reviewing reports, and removing content or accounts that break our Terms.</li>
+  </ul>
+  <p>We don't use your information for advertising, and we don't build profiles of you for anyone else.</p>
+
+  <h2>AI Coach and third-party AI</h2>
+  <p>The AI Coach is powered by Claude, an AI model made by Anthropic. The Coach is off until you agree to share data with it, and you can turn sharing off at any time in Settings → AI Coach. When it's on and you send the Coach a message, Climb sends Anthropic:</p>
+  <ul>
+    <li>your message and recent Coach conversation, and any photo you attach;</li>
+    <li>context from your account so replies are personal: your first name, your goals, your completions and missed goals from the last 14 days, your ascent count, your saved recipe/workout notes, and your most recent saved health stats.</li>
+  </ul>
+  <p>Anthropic processes this data to generate the Coach's reply under its commercial API terms, which do not allow it to use the data to train its models. The Coach gives general fitness and wellness information only — it is not medical advice.</p>
 
   <h2>What we don't do</h2>
   <ul>
     <li>We don't show ads.</li>
-    <li>We don't use third-party analytics or advertising trackers.</li>
+    <li>We don't use third-party analytics, advertising, or tracking SDKs, and we don't track you across other companies' apps or websites.</li>
     <li>We don't sell or rent your personal information to anyone.</li>
-    <li>We don't track your real-time location.</li>
+    <li>We don't track your location.</li>
   </ul>
 
   <h2>Who we share information with</h2>
-  <p>We share information only with the service providers that make Climb work: our database and file-storage provider (Supabase), and Anthropic, which powers the AI Coach. These providers process data on our behalf and are not permitted to use it for their own purposes.</p>
-  <p>Content you post is visible to other Climb users according to the privacy setting you choose for each post — public, friends only, a specific group, or just yourself.</p>
+  <p>We share information only with the service providers that make Climb work:</p>
+  <ul>
+    <li><strong>Supabase</strong> — database, authentication, file storage, and server functions.</li>
+    <li><strong>Anthropic</strong> — powers the AI Coach, only when you've turned it on (described above).</li>
+    <li><strong>Expo and Apple Push Notification service</strong> — deliver push notifications. They receive your device's push token and the notification text (for example, "Sam nudged you" and the goal name).</li>
+  </ul>
+  <p>These providers process data on our behalf to provide their service to Climb, and we require them to protect it at least as well as this policy does. We may also disclose information if required by law or to protect the safety of our users.</p>
+  <p><strong>Other Climb users</strong> see content according to the privacy setting you choose for each goal and post — public, friends, a specific group, or just you. Your first name, username, and profile photo are visible to other users. Profile photos are stored at a public link, so anyone who has the link can view the image.</p>
 
   <h2>Data retention and deletion</h2>
-  <p>We keep your information for as long as your account is active. You can permanently delete your account and its associated data at any time from Settings → Delete Account inside the app.</p>
+  <ul>
+    <li>We keep your information while your account is active.</li>
+    <li>You can delete individual posts and comments at any time.</li>
+    <li>You can permanently delete your account from Settings → Delete account. This deletes your profile, goals, posts, photos and videos, comments, reactions, messages, friendships, AI Coach history and notes, health stats, and push tokens. It can't be undone.</li>
+    <li>Reports you filed are deleted with your account. Reports others filed about you may be kept, without your account attached, for as long as needed to enforce our Terms.</li>
+    <li>Backups maintained by our providers are overwritten on their normal schedule.</li>
+    <li>Content we remove for breaking our Terms may be kept briefly as evidence for safety or legal reasons.</li>
+  </ul>
+  <p>To request a copy or deletion of your data another way, email us at the address below.</p>
 
   <h2>Your choices and controls</h2>
   <ul>
-    <li>Choose the visibility of each post you share (public, friends, group, or private).</li>
-    <li>Block or report another user directly from their profile or a post.</li>
+    <li>Choose the visibility of each goal and post (public, friends, group, or private).</li>
+    <li>Turn AI Coach data sharing on or off in Settings → AI Coach.</li>
+    <li>Turn notifications, camera, microphone, and photo access on or off in your iPhone's Settings.</li>
+    <li>Block or report another user from their profile; report posts, comments, and messages directly.</li>
     <li>Delete your account and data at any time.</li>
   </ul>
 
   <h2>Children's privacy</h2>
-  <p>Climb is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, contact us and we will remove it.</p>
+  <p>Climb is for people 13 and older. It is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child under 13 has created an account, contact us and we will delete it.</p>
 
   <h2>Security</h2>
-  <p>We use industry-standard practices to protect your information, including encrypted connections and access controls that limit who can view your private content.</p>
+  <p>We use industry-standard practices to protect your information, including encrypted connections and database access rules that limit who can see your content. Proof photos and videos are kept in private storage. No system is perfectly secure, so please use a strong, unique password.</p>
 
   <h2>Changes to this policy</h2>
-  <p>We may update this policy as Climb changes. We'll update the "Last updated" date above whenever we do.</p>
+  <p>We may update this policy as Climb changes. We'll update the "Last updated" date above, and for important changes we'll let you know in the app.</p>
 
   <h2>Contact us</h2>
   <p>Questions about this policy or your data? Email us at <a href="mailto:climbapp2026@gmail.com">climbapp2026@gmail.com</a>.</p>
 
-  <footer>Climb — <a href="support.html">Support</a></footer>
+  <footer>Climb — <a href="terms.html">Terms &amp; Community Guidelines</a> · <a href="support.html">Support</a></footer>
 </div>
 </body>
 </html>
